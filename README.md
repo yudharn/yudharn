@@ -23,7 +23,7 @@ I'm **Yudharn**. I build **Android kernels & Recovery OFOX** mostly for **POCO F
 ## My Project HyperCool
 
 <p align="center">
-  <img src="assets/banner-rounded.svg" alt="HyperCool — Heat &amp; Battery Fix for Android" width="100%">
+  <img src="assets/hypercool-poster.jpg" alt="HyperCool: a cooler phone, a longer battery, one clean WebUI" width="100%">
 </p>
 
 <p align="center">
